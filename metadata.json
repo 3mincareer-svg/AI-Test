@@ -1,0 +1,6 @@
+{
+  "name": "AI 디지털 역량 자가진단 코치",
+  "description": "6단계 42개 문항을 통해 디지털 기초부터 AI 자동화까지 역량을 스스로 진단하고, 맞춤형 학습 경로와 리포트를 제공하는 전문 자가진단 코칭 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
